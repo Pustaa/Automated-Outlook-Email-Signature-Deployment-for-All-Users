@@ -1,0 +1,2 @@
+# Automated-Outlook-Email-Signature-Deployment-for-All-Users
+Designed and deployed an automated email signature system for all current across the organization. Built four HTML templates and implemented PowerShell automation to assign the correct signature based on the user’s Office attribute in Microsoft 365. The solution supports hybrid AD–Azure environments and deploys signatures to Outlook Desktop
